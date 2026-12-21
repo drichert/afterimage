@@ -33,6 +33,4 @@ Do not expose USB flashing or a general shell across the internet. Direct local 
 
 ## Current status
 
-- Initial design and community firmware research only.
-- No firmware implementation, toolchain build, dependency pin, local device interrogation, backup, or hardware test yet.
-- Next action: local read-only USB inventory and fm1-base template evaluation.
+See the [Phase 0A bench report](docs/phase-0a.md). USB inventory, host simulation and USB-only cross-build passed. REC entry, fresh backup integrity and return to normal USB enumeration passed. The operator confirmed normal V15 operation after reboot. Private comparison with earlier unit IDs remains open. Restore is untested. No flashing.
